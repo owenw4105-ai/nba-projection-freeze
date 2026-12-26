@@ -1,0 +1,9 @@
+NBA player projection study: 2026-27 forecast freeze
+SHA-256: 2461a46e2cb9a588c0e209ed5979375f70fc8432dd6e6cbf857d49f649e4bc22
+File name: PRIVATE_2026-27_forecasts.json (kept private; contains player data)
+Created (UTC): 2026-12-26T00:10:55+00:00
+Data used: 2015-16 through 2025-26 regular seasons only
+Protocol and code lock SHA-256: 5d1e64e2eea6589e0fa6135c7fb18cdafe552ad1a7d567de210e6a880592ecd8
+Real 2019-20 to 2025-26 result SHA-256: e549a75b479b4ffe0473e2f9ea4ad075b446aa8dece0af565760ab12bac4028e
+Selected model: simple three-season projection + skill rates
+Only games played after this text is publicly timestamped count as the prospective test.
