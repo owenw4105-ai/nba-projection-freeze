@@ -1,0 +1,15 @@
+NBA defensive projection, adopted model: 2026-27 forecast freeze
+SHA-256: 9ad1c712856efd5c328840f218d73cf5e910904ac8bb682616928c1ece214c5e
+File name: PRIVATE_2026-27_adopted_defensive_forecasts.json (kept private; contains player data)
+Created (UTC): 2026-12-27T01:40:40+00:00
+Data used: 2015-16 through 2025-26 regular seasons only
+Model: simple projection plus box scores, locked and unchanged
+Projection protocol and code lock SHA-256: f0d4ecc6daec0c10cf7ddf4f44edd8ebd04778b871cfbcc408365ee372b96499
+Locked projection result SHA-256: cf5dad9362e97d129447b31b2dda78bf3389127888f0608d5b11e86f00b01c35
+Opponent adjustment, the earlier offensive freeze SHA-256: 2461a46e2cb9a588c0e209ed5979375f70fc8432dd6e6cbf857d49f649e4bc22
+Comparison model, the earlier defensive freeze SHA-256: eda01715ac08724ef5b11a92e763871f9ce202def5a97cfddd33ae55ba9dd2f2
+Scoring instructions SHA-256: f87a4c082ac1798bce5768047f9e123f7332d3c77e04b9617ae04c3425de5311
+Only games dated after this text's public release date (US Eastern) count as prospective evidence for this model.
+The two defensive forecasts are compared prospectively on the same games: those dated after the later of their two release dates.
+The independent audit of the historical study was not finished at this time. This freeze is not final acceptance of that study.
+Neither earlier freeze, nor its date, is changed.
