@@ -1,0 +1,9 @@
+NBA projection study: deployment eligibility criteria for the sealed 2026-27 forecasts
+File: Deployment eligibility criteria v1.2.md
+SHA-256: 7c20656dce5afb6838dff9dac4545cdb78225a9fb749d05d58e09bd14e5a6bdd
+Finalized: 2026-12-27. Written without reading any 2026-27 result.
+Scope: decides which evidence label a forecast may carry. "Prospectively validated" requires a supported three-season combined evaluation.
+It does not change the frozen scoring rules, the closed studies or the three forecast freezes:
+2461a46e2cb9a588c0e209ed5979375f70fc8432dd6e6cbf857d49f649e4bc22
+eda01715ac08724ef5b11a92e763871f9ce202def5a97cfddd33ae55ba9dd2f2
+9ad1c712856efd5c328840f218d73cf5e910904ac8bb682616928c1ece214c5e
